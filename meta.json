@@ -1,10 +1,10 @@
 {
   "id": "7f3a91c04e2b",
   "title": "Canadian Citizenship",
-  "description": "Everything in the official IRCC study guide, Discover Canada, turned into a complete course — history, government, rights and responsibilities, symbols, and every region. Built from the actual government guide (including its own real photos), not a summary of it — reading through this course covers the same ground as reading the book itself.",
+  "description": "An independent study course covering the topics of Discover Canada, IRCC's citizenship study guide — history, government, rights and responsibilities, symbols, and every region. Written in plain language, with notes where facts have changed since the guide was printed. It is not an official IRCC product.",
   "image": "cover.png",
   "file": "canadian-citizenship.zip",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "tags": [
     "canada",
     "citizenship",
@@ -16,7 +16,7 @@
     {
       "version": "1.0.0",
       "date": "2026-10-02",
-      "notes": "Initial release — built from the official Discover Canada study guide (IRCC), using the guide's own photos as card images, covering all 18 decks: applying for citizenship, rights and responsibilities, history, government, justice, symbols, the economy, and every region."
+      "notes": "Initial release — built from the official Discover Canada study guide (IRCC), covering all 18 decks: applying for citizenship, rights and responsibilities, history, government, justice, symbols, the economy, and every region."
     },
     {
       "version": "1.0.1",
@@ -27,6 +27,11 @@
       "version": "1.0.2",
       "date": "2026-11-08",
       "notes": "Fixed an incorrect answer on one card."
+    },
+    {
+      "version": "1.0.3",
+      "date": "2026-12-25",
+      "notes": "Updated cards, glossary, and pictures."
     }
   ],
   "toc": [
