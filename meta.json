@@ -4,7 +4,7 @@
   "description": "An independent study course covering the topics of Discover Canada, IRCC's citizenship study guide — history, government, rights and responsibilities, symbols, and every region. Written in plain language, with notes where facts have changed since the guide was printed. It is not an official IRCC product.",
   "image": "cover.png",
   "file": "canadian-citizenship.zip",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "tags": [
     "canada",
     "citizenship",
@@ -32,6 +32,11 @@
       "version": "1.0.3",
       "date": "2026-12-25",
       "notes": "Updated cards, glossary, and pictures."
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-12-27",
+      "notes": "Clearer wording and formatting in cards and articles."
     }
   ],
   "toc": [
